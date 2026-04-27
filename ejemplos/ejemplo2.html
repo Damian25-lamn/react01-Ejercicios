@@ -1,0 +1,40 @@
+<html lang="es">
+<head>
+    <title>Ejemplo 1</title>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+
+    <script language="javascript">
+
+        $(document).ready(function () {
+
+            var text = "mundo!";
+
+            $('#miBoton').click(function () {
+                if(text === "mundo!") {
+                    text = "Jquery!";
+                } else {
+                    text = "mundo!";
+                }
+
+                $('#miSpan').html(text);
+
+                $('#root').append("<p> Nuevo Parrafo</p>")
+            });
+        });
+
+    </script>
+</head>
+
+<body>
+Hola <span id="miSpan">mundo!</span>
+<br/>
+<button id="miBoton">Click</button>
+
+<br/>
+<div id = "root" style="border: 5px solid darkred">
+    Mi ROOT
+</div>
+
+</body>
+</html>
